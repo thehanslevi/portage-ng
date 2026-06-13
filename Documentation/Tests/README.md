@@ -4229,7 +4229,7 @@ Total: 15 actions (1 useflag, 5 downloads, 5 installs, 4 runs), grouped into 7 s
 
 Expanding use flags output
 
-**Expected:** The printer should succesfully split up the different expanding use
+**Expected:** The printer should successfully split up the different expanding use
 
 ![test54](test54/test54.svg)
 

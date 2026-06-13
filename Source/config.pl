@@ -997,7 +997,7 @@ config:powerline_bubbles_env_ok :-
 config:default_printing_style('fancy').
 
 
-%! confg:printing_style(?Setting)
+%! config:printing_style(?Setting)
 %
 % Retrieves the printing style ('short', 'column' or 'fancy')
 %

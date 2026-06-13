@@ -36,7 +36,7 @@ os:compose_path(Path,RelativePath,NewPath) :-
 %! os:compose_path(+List,-Path)
 %
 % Given a list of path components, composes a new path by combining
-% path segments using correct OS seperator
+% path segments using correct OS separator
 
 os:compose_path(List,Path) :-
   atomic_list_concat(List,'/',Path).

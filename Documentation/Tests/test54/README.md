@@ -4,7 +4,7 @@
 
 Expanding use flags output
 
-**Expected:** The printer should succesfully split up the different expanding use
+**Expected:** The printer should successfully split up the different expanding use
 
 ![test54](test54.svg)
 
